@@ -1,19 +1,6 @@
-<!doctype html>
-<html lang="es-AR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow">
-<meta name="referrer" content="no-referrer">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%2084%22%20role%3D%22img%22%20aria-label%3D%22Zuppa%20distribuidora%22%3E%0A%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22zg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220.35%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e3242b%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%23cf1f26%22/%3E%3Cstop%20offset%3D%22.78%22%20stop-color%3D%22%234a1416%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23111%22/%3E%3C/linearGradient%3E%3C/defs%3E%0A%20%20%3Cpath%20fill%3D%22url%28%23zg%29%22%20d%3D%22M79%202%20C87%2023%2077%2043%2059%2043%20C48.5%2043%2041%2037.5%2037.5%2029%20L45%2026.5%20C48%2032%2052.5%2035%2059%2035%20C71.5%2035%2081.5%2022%2079%202%20Z%22/%3E%0A%20%20%3Cpath%20fill%3D%22%23e3242b%22%20d%3D%22M32%2013%20L49.5%2022%20L36.5%2032.5%20Z%22/%3E%0A%20%20%3Ctext%20x%3D%2260%22%20y%3D%2266%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%20Black%2CArial%2CHelvetica%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20letter-spacing%3D%220.5%22%20fill%3D%22%23141414%22%3EZUPPA%3C/text%3E%0A%20%20%3Ctext%20x%3D%2260%22%20y%3D%2279%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%228.2%22%20letter-spacing%3D%222.6%22%20fill%3D%22%239a9a9a%22%3Edistribuidora%3C/text%3E%0A%3C/svg%3E">
-<style>
-html{-webkit-text-size-adjust:100%}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{margin:0;font-size:14px}
-img,svg{max-width:100%}
-[hidden]{display:none!important}
-</style>
+<!doctype html><html><head><meta charset=utf8><meta name="referrer" content="no-referrer"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Seguimiento Comercial Zuppa</title>
+<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
@@ -150,8 +137,6 @@ td .bar-in{display:inline-block;height:6px;border-radius:3px;background:var(--na
 @media (max-width:640px){header.top{position:static}.bar{flex-direction:column;align-items:stretch;gap:8px}nav.tabs{flex:none;width:100%;max-width:100%}.filters label{flex:1 1 140px}.filters select{width:100%;min-width:0}.kpi .val{font-size:30px}.vh h1{font-size:24px}.filters .stamp{margin-left:0;text-align:left}.cal{flex:1 1 100%}.cal-btn{width:100%;min-width:0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
-</head>
-<body>
 
 <header class="top">
   <div class="wrap">
@@ -186,62 +171,9 @@ td .bar-in{display:inline-block;height:6px;border-radius:3px;background:var(--na
   </div>
 </header>
 
-<main class="wrap" id="main"><p class="note">Cargando el tablero… (versión 3 · 13/11)</p></main>
+<main class="wrap" id="main"><p class="note">Cargando el tablero… (versión 3 · 02/12)</p></main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script>
-/* Carga de datos: el link trae ?api=<servicio de Apps Script>&k=<llave> */
-function avisoError(titulo, detalle){
-  if (window.__avisoMostrado) return; window.__avisoMostrado = true;
-  const el=document.getElementById('main');
-  el.innerHTML='<div class="card" style="max-width:720px;margin-top:8px"><h2></h2><p style="margin:0 0 8px"></p><p class="note" style="margin:0">Si el problema sigue, mandá una captura de este mensaje.</p></div>';
-  el.querySelector('h2').textContent=titulo; el.querySelector('p').textContent=detalle;
-}
-(function(){
-  // Dirección del servicio de datos (Apps Script). Si alguna vez cambia, se reemplaza acá o se pasa con ?api=
-  const API_DEF='https://script.google.com/macros/s/AKfycbw_rWLbYPKEEe7grVSIZfZApiR_Gzv9Ra2y36QSQXmFoHzPu9uqloUq0wpE8Q1E5EUAzw/exec';
-  const q=new URLSearchParams(location.search), api=q.get('api')||API_DEF;
-  const ls={get:n=>{try{return localStorage.getItem(n)}catch(e){return null}}, set:(n,v)=>{try{localStorage.setItem(n,v)}catch(e){}}, del:n=>{try{localStorage.removeItem(n)}catch(e){}}};
-  let k=q.get('k');
-  if(k) ls.set('zuppa-llave',k); else k=ls.get('zuppa-llave');
-  if(!k){ avisoError('Falta la llave del tablero','Abrí el tablero con el link completo que se genera desde la planilla (menú Tablero Zuppa → 3. Generar link del tablero). Después de la primera vez, este navegador la recuerda.'); return; }
-  if(!/^https:\/\/script\.google(usercontent)?\.com\//.test(api)){ avisoError('El link no es válido','La dirección del servicio de datos tiene que ser la de la aplicación web de Apps Script (termina en /exec).'); return; }
-
-  // Datos guardados de la última visita: el tablero abre al instante y después busca los nuevos.
-  let guardado=null;
-  try{ const g=JSON.parse(ls.get('zuppa-datos')||'null'); if(g&&g.k===k&&g.d) guardado=g.d; }catch(e){}
-  const arrancar=()=>{ const correr=()=>{ const app=document.createElement('script'); app.textContent=document.getElementById('app').textContent; document.body.appendChild(app); }; if(document.getElementById('app')) correr(); else document.addEventListener('DOMContentLoaded', correr); };
-  const nota=t=>{ const st=document.getElementById('stamp'); if(!st) return; let n=document.getElementById('nota-datos'); if(!n){ n=document.createElement('div'); n.id='nota-datos'; st.appendChild(n); } n.textContent=t; if(!t) n.remove(); };
-  if(guardado){ window.DATA=JSON.parse(guardado); arrancar(); nota('Buscando datos nuevos…'); }
-  else document.getElementById('main').innerHTML='<p class="note">Cargando datos… La primera vez puede tardar unos segundos.</p>';
-
-  window.DATA=guardado? window.DATA : undefined;
-  const previo=window.DATA;
-  const s=document.createElement('script');
-  s.src=api+(api.indexOf('?')<0?'?':'&')+'k='+encodeURIComponent(k)+'&t='+Date.now();
-  s.onload=function(){
-    if(window.DATA_ERROR){
-      if(/llave/.test(window.DATA_ERROR)){ ls.del('zuppa-llave'); ls.del('zuppa-datos'); window.__avisoMostrado=false; }
-      if(guardado && !/llave/.test(window.DATA_ERROR)){ nota('No se pudieron traer datos nuevos: se muestran los de la última visita.'); return; }
-      avisoError('No se pudieron cargar los datos', window.DATA_ERROR); return;
-    }
-    if(!window.DATA || window.DATA===previo){
-      if(guardado){ nota('No se pudieron traer datos nuevos: se muestran los de la última visita.'); return; }
-      avisoError('No se pudieron cargar los datos','El servicio respondió sin datos. Revisá que la aplicación web esté implementada con acceso "Cualquier persona".'); return;
-    }
-    const nuevo=JSON.stringify(window.DATA);
-    ls.set('zuppa-datos', JSON.stringify({k:k, d:nuevo}));
-    if(!guardado){ arrancar(); return; }
-    if(nuevo!==guardado){ window.DATA=previo; nota('Hay datos nuevos: actualizando…'); location.reload(); return; }
-    window.DATA=previo; nota('');
-  };
-  s.onerror=function(){
-    if(guardado){ nota('Sin conexión con el servicio: se muestran los datos de la última visita.'); return; }
-    avisoError('No se pudo conectar con el servicio de datos','Revisá que la aplicación web de Apps Script esté implementada como "Cualquier persona" y que el link sea el actual.');
-  };
-  document.head.appendChild(s);
-})();
-</script>
 <script type="text/plain" id="app">
 function avisoError(titulo, detalle){
   if (window.__avisoMostrado) return; window.__avisoMostrado = true;
@@ -390,12 +322,12 @@ const rentFoot = (r,lbl='Total') => [lbl,r.ne,r.hl,r.ph,r.pmb,r.ts,r.pmts];
 function monthAgg(rows){ const m=grp(rows,r=>r[0]*100+r[1],[4,5,6]); return k=>m.get(k)||[0,0,0]; }
 
 /* ---------- lectura del analista (texto escrito a mano: se actualiza junto con esta fecha) ---------- */
-const LECTURA_FECHA = '13/11/2026';
-const LECTURA = `     <li><span class="sev bad"></span><p><b>Cerveza mejora el ritmo, pero no alcanza.</b> Lleva 2.794 HL, 40% del objetivo con 43% del mes transcurrido. Desde el 4/11 promedia 192 HL por día hábil (eran 162 al 11/11) y necesita 324: a ese ritmo cerraría cerca de 5.300 HL, 76% del objetivo. El 12/11 vendió 381 HL, el mejor día desde el arranque del mes.</p></li>
-     <li><span class="sev good"></span><p><b>UNG va justo al ritmo que necesita y recuperó precio.</b> Lleva 1.987 HL (40% del objetivo) y desde el 4/11 vende 227 HL por día hábil, contra 228 necesarios. Después de caer a $103 mil/HL el 11/11, el 12 y el 13 salió a $165 y $151 mil, y el mes quedó en $129 mil (−2% contra el mínimo). Mayorista sigue en $115 mil.</p></li>
-     <li><span class="sev bad"></span><p><b>Cerveza sigue debajo del mínimo 9 de 10 días.</b> Promedia $288 mil/HL contra $320 mil, con una brecha de $90 M. Mayorista concentra 51% del volumen de Cerveza a $273 mil; K+T está en $311 mil.</p></li>
-     <li><span class="sev warn"></span><p><b>El margen bruto sigue en −8,9% sin trade spend.</b> Con TS queda en 9,5%. Mayorista es el canal más flojo (6,9% con TS). Andes Blanca lata 710 ya pierde $7,0 M aun con TS (el doble que al 11/11), seguida por Andes lata 473 (−$3,3 M) y Corona lata 473 (−$1,5 M).</p></li>
-     <li><span class="sev info"></span><p><b>Compraron 1.570 clientes, 58% de la cartera activa.</b> Con 43% del mes transcurrido ya son el 75% de los clientes de octubre. Por vendedor, Córdoba, Zubelzu y Bilyk están debajo del 50% de su cartera; Cubillos lleva 87%, y García y Salatino, 67% y 68%.</p></li>`;
+const LECTURA_FECHA = '02/12/2026';
+const LECTURA = `     <li><span class="sev good"></span><p><b>Noviembre cerró con Cerveza arriba del objetivo.</b> Vendió 7.340 HL, 105% de los 7.000 HL: la segunda quincena compensó el arranque flojo (al 13/11 el ritmo apuntaba a 76%). UNG cerró en 4.719 HL, 95% de su objetivo. En total fueron 12.372 HL, 3% menos que noviembre de 2025, con 2.001 clientes con compra (+6%).</p></li>
+     <li><span class="sev info"></span><p><b>Diciembre arranca con la carga de Cerveza.</b> Lleva 1.094 HL en dos días, 11% del objetivo de 9.750 con 8% del mes transcurrido. El 2/12 facturó 926 HL, más de la mitad por Mayorista. Para cumplir necesita 376 HL por día hábil en los 23 que quedan. El objetivo es 4% menor que lo vendido en diciembre de 2025 (10.126 HL).</p></li>
+     <li><span class="sev bad"></span><p><b>Esa carga salió muy barata.</b> Cerveza promedia $266 mil/HL, 17% debajo del mínimo de $320 mil, con una brecha de $59 M en solo dos días. El 2/12 salió a $259 mil, y en el mes Mayorista está en $256 mil y Refrigerado en $258 mil. Noviembre había cerrado en $287 mil.</p></li>
+     <li><span class="sev warn"></span><p><b>UNG empieza lento, pero con buen precio.</b> Lleva 201 HL, 3% del objetivo de 6.359, y necesita 268 HL por día hábil. El precio está en $178 mil/HL, bien arriba del mínimo de $132 mil (noviembre cerró en $132 mil).</p></li>
+     <li><span class="sev info"></span><p><b>Compraron 547 clientes, 20% de la cartera activa de 2.715.</b> Diciembre de 2025 cerró con 2.014 clientes con compra. El margen bruto está en −17,8% sin trade spend y 8,1% con TS; con dos días de datos, conviene leerlo recién la semana que viene.</p></li>`;
 
 /* ---------- vistas ---------- */
 const V = {};
@@ -849,6 +781,49 @@ if(!location.hash){ try{ const v=localStorage.getItem('zuppa-view'); if(v&&V[v])
 else st.view = V[location.hash.slice(1)]? location.hash.slice(1) : 'ejecutivo';
 render();
 </script>
+<script>
+/* Cargador: pide los datos al servicio de Apps Script con la llave del link y arranca el tablero.
+   Guarda la llave y los últimos datos en el navegador: abre al instante y actualiza en segundo plano. */
+(function () {
+  const API_DEF = 'https://script.google.com/macros/s/AKfycbw_rWLbYPKEEe7grVSIZfZApiR_Gzv9Ra2y36QSQXmFoHzPu9uqloUq0wpE8Q1E5EUAzw/exec';
+  const q = new URLSearchParams(location.search);
+  const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+               set(k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } } };
+  let llave = q.get('k');
+  if (llave) ls.set('zuppa-llave', llave); else llave = ls.get('zuppa-llave');
+  const api = q.get('api') || API_DEF;
+  const main = () => document.getElementById('main');
+  const aviso = (t, d) => { main().innerHTML = `<div class="card" style="max-width:720px;margin-top:8px"><h2>${t}</h2><p style="margin:0">${d}</p></div>`; };
+  let arrancado = false;
+  const arrancar = datos => {
+    if (arrancado) return; arrancado = true;
+    window.DATA = datos;
+    const s = document.createElement('script');
+    s.textContent = document.getElementById('app').textContent;
+    document.body.appendChild(s);
+  };
+  const listo = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn) : fn();
 
-</body>
-</html>
+  listo(() => {
+    if (!llave) { aviso('Falta la llave del tablero', 'Abrí el tablero con el link completo que te compartieron (el que termina en <b>?k=…</b>). Después de la primera vez, el navegador la recuerda.'); return; }
+    const guardado = ls.get('zuppa-datos-v2');
+    if (guardado) { try { arrancar(JSON.parse(guardado)); } catch (e) {} }
+    window.DATA = undefined; window.DATA_ERROR = undefined;
+    const s = document.createElement('script');
+    s.src = `${api}?k=${encodeURIComponent(llave)}&t=${Date.now()}`;
+    s.onload = () => {
+      if (window.DATA_ERROR) { if (!arrancado) aviso('No se pudieron cargar los datos', window.DATA_ERROR); return; }
+      const datos = window.DATA;
+      if (!datos) { if (!arrancado) aviso('No se pudieron cargar los datos', 'El servicio de datos respondió sin datos. Probá recargar en unos minutos.'); return; }
+      const nuevo = JSON.stringify(datos);
+      if (nuevo === guardado) return;
+      ls.set('zuppa-datos-v2', nuevo);
+      if (arrancado) location.reload(); else arrancar(datos);
+    };
+    s.onerror = () => { if (!arrancado) aviso('No se pudieron cargar los datos', 'No hubo respuesta del servicio de datos de Google. Revisá la conexión y recargá la página.'); };
+    document.head.appendChild(s);
+  });
+})();
+</script>
+
+</body></html>
